@@ -2,8 +2,7 @@
 
 ## 버전관리 시스템
 
-> git
-> github
+> git / github
 > 
 - 사용 이유 : 가장 보편적이며 레퍼런스가 많고 이슈 트래킹, CI 파이프라인 구축 원활, 내가 가장 많이 써온 SVN, cloud SVN service
 - 오픈소스 여부 : Public
@@ -11,7 +10,7 @@
 ## API 설계 원칙
 
 > 통신 규약 : HTTP API or graphQL
-> 직렬화 형식 : Json
+> / 직렬화 형식 : Json
 > 
 
 ## 인증 스키마
@@ -38,7 +37,7 @@
 ## Server Instance
 
 > DMS lab Cloud 
-> Dockerized
+> / Dockerized
 > 
 
 ## DB
